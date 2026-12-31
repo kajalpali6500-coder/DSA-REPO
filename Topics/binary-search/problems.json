@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "binary-search",
+    "name": "Binary Search",
+    "tagId": "11"
+  },
+  "updatedAt": "2026-12-31T07:16:20.783Z",
+  "problems": [
+    {
+      "frontendId": "400",
+      "title": "Nth Digit",
+      "slug": "nth-digit",
+      "problemName": "0400-nth-digit",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/nth-digit/",
+      "folderPath": "0400-nth-digit/",
+      "readmePath": "0400-nth-digit/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0400-nth-digit.cpp",
+          "path": "0400-nth-digit/0400-nth-digit.cpp",
+          "sha": "5d0415ec7e5b02fc2ec3928982bf92a7637c6927",
+          "lastSyncedAt": "2026-12-31T07:16:20.783Z"
+        }
+      ]
+    }
+  ]
+}
