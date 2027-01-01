@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 2 | 0 | 2 | 0 |
+| 3 | 1 | 2 | 0 |
 
 ## Activity
 
@@ -16,21 +16,23 @@
 | Date | Problems |
 | --- | ---: |
 | 2026-12-31 | 1 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Binary Search | 1 | 50% |
-| Math | 1 | 50% |
-| String | 1 | 50% |
+| Math | 2 | 67% |
+| Array | 1 | 33% |
+| Binary Search | 1 | 33% |
+| String | 1 | 33% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
+| [Array](Topics/array/) | 1 |
 | [Binary Search](Topics/binary-search/) | 1 |
-| [Math](Topics/math/) | 1 |
+| [Math](Topics/math/) | 2 |
 | [String](Topics/string/) | 1 |
 <!---LeetHub Summary End-->
