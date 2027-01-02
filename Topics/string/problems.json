@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-01T07:01:15.277Z",
+  "updatedAt": "2027-01-02T04:08:42.822Z",
   "problems": [
     {
       "frontendId": "6",
@@ -44,6 +44,26 @@
           "path": "0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java",
           "sha": "dbf7794e13fc4182146c733f3eb4bbb884520541",
           "lastSyncedAt": "2027-01-01T07:01:15.277Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0412-fizz-buzz.py",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.py",
+          "sha": "7d51a6fac0d56de4ebe705a03c117957424d5a89",
+          "lastSyncedAt": "2027-01-02T04:08:42.822Z"
         }
       ]
     }
