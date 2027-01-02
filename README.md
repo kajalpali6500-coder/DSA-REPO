@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 12 | 9 | 2 | 1 |
+| 13 | 10 | 2 | 1 |
 
 ## Activity
 
@@ -17,18 +17,18 @@
 | --- | ---: |
 | 2026-12-31 | 1 |
 | 2027-01-01 | 3 |
-| 2027-01-02 | 8 |
+| 2027-01-02 | 9 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 58% |
-| String | 5 | 42% |
-| Math | 3 | 25% |
-| Hash Table | 2 | 17% |
-| Simulation | 2 | 17% |
-| Two Pointers | 2 | 17% |
+| Array | 8 | 62% |
+| String | 5 | 38% |
+| Hash Table | 3 | 23% |
+| Math | 3 | 23% |
+| Simulation | 2 | 15% |
+| Two Pointers | 2 | 15% |
 | Binary Search | 1 | 8% |
 | Matrix | 1 | 8% |
 | Prefix Sum | 1 | 8% |
@@ -38,9 +38,9 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 7 |
+| [Array](Topics/array/) | 8 |
 | [Binary Search](Topics/binary-search/) | 1 |
-| [Hash Table](Topics/hash-table/) | 2 |
+| [Hash Table](Topics/hash-table/) | 3 |
 | [Math](Topics/math/) | 3 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
