@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 6 | 3 | 2 | 1 |
+| 7 | 4 | 2 | 1 |
 
 ## Activity
 
@@ -17,29 +17,31 @@
 | --- | ---: |
 | 2026-12-31 | 1 |
 | 2027-01-01 | 3 |
-| 2027-01-02 | 2 |
+| 2027-01-02 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 3 | 50% |
-| String | 3 | 50% |
-| Array | 2 | 33% |
-| Binary Search | 1 | 17% |
-| Hash Table | 1 | 17% |
-| Prefix Sum | 1 | 17% |
-| Simulation | 1 | 17% |
-| Sliding Window | 1 | 17% |
+| Array | 3 | 43% |
+| Math | 3 | 43% |
+| String | 3 | 43% |
+| Binary Search | 1 | 14% |
+| Hash Table | 1 | 14% |
+| Matrix | 1 | 14% |
+| Prefix Sum | 1 | 14% |
+| Simulation | 1 | 14% |
+| Sliding Window | 1 | 14% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 2 |
+| [Array](Topics/array/) | 3 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Hash Table](Topics/hash-table/) | 1 |
 | [Math](Topics/math/) | 3 |
+| [Matrix](Topics/matrix/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
