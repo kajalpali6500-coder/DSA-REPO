@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2027-01-02T04:08:42.822Z",
+  "updatedAt": "2027-01-02T05:00:28.039Z",
   "problems": [
     {
       "frontendId": "412",
@@ -24,6 +24,26 @@
           "path": "0412-fizz-buzz/0412-fizz-buzz.py",
           "sha": "7d51a6fac0d56de4ebe705a03c117957424d5a89",
           "lastSyncedAt": "2027-01-02T04:08:42.822Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1920",
+      "title": "Build Array from Permutation",
+      "slug": "build-array-from-permutation",
+      "problemName": "1920-build-array-from-permutation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/build-array-from-permutation/",
+      "folderPath": "1920-build-array-from-permutation/",
+      "readmePath": "1920-build-array-from-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1920-build-array-from-permutation.py",
+          "path": "1920-build-array-from-permutation/1920-build-array-from-permutation.py",
+          "sha": "fe333033c30d2323b8af9e3eb3bed17bbb736aa4",
+          "lastSyncedAt": "2027-01-02T05:00:28.039Z"
         }
       ]
     }
