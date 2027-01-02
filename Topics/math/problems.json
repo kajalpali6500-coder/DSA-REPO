@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2027-01-01T06:58:00.420Z",
+  "updatedAt": "2027-01-02T04:08:42.822Z",
   "problems": [
     {
       "frontendId": "66",
@@ -44,6 +44,26 @@
           "path": "0400-nth-digit/0400-nth-digit.cpp",
           "sha": "5d0415ec7e5b02fc2ec3928982bf92a7637c6927",
           "lastSyncedAt": "2026-12-31T07:16:20.783Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0412-fizz-buzz.py",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.py",
+          "sha": "7d51a6fac0d56de4ebe705a03c117957424d5a89",
+          "lastSyncedAt": "2027-01-02T04:08:42.822Z"
         }
       ]
     }
