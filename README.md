@@ -5,7 +5,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 11 | 8 | 2 | 1 |
+| 12 | 9 | 2 | 1 |
 
 ## Activity
 
@@ -17,28 +17,28 @@
 | --- | ---: |
 | 2026-12-31 | 1 |
 | 2027-01-01 | 3 |
-| 2027-01-02 | 7 |
+| 2027-01-02 | 8 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 6 | 55% |
-| String | 5 | 45% |
-| Math | 3 | 27% |
-| Hash Table | 2 | 18% |
-| Simulation | 2 | 18% |
-| Binary Search | 1 | 9% |
-| Matrix | 1 | 9% |
-| Prefix Sum | 1 | 9% |
-| Sliding Window | 1 | 9% |
-| Sorting | 1 | 9% |
+| Array | 7 | 58% |
+| String | 5 | 42% |
+| Math | 3 | 25% |
+| Hash Table | 2 | 17% |
+| Simulation | 2 | 17% |
+| Two Pointers | 2 | 17% |
+| Binary Search | 1 | 8% |
+| Matrix | 1 | 8% |
+| Prefix Sum | 1 | 8% |
+| Sliding Window | 1 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 6 |
+| [Array](Topics/array/) | 7 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Hash Table](Topics/hash-table/) | 2 |
 | [Math](Topics/math/) | 3 |
@@ -48,5 +48,5 @@
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
 | [String](Topics/string/) | 5 |
-| [Two Pointers](Topics/two-pointers/) | 1 |
+| [Two Pointers](Topics/two-pointers/) | 2 |
 <!---LeetHub Summary End-->
