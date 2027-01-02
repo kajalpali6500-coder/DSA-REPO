@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-02T04:40:52.448Z",
+  "updatedAt": "2027-01-02T04:52:24.849Z",
   "problems": [
     {
       "frontendId": "6",
@@ -44,6 +44,26 @@
           "path": "0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java",
           "sha": "dbf7794e13fc4182146c733f3eb4bbb884520541",
           "lastSyncedAt": "2027-01-01T07:01:15.277Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "0344-reverse-string/",
+      "readmePath": "0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0344-reverse-string.py",
+          "path": "0344-reverse-string/0344-reverse-string.py",
+          "sha": "7e8974bdf0dd7fa0dd093c6ce1d0729d2eba99c5",
+          "lastSyncedAt": "2027-01-02T04:52:24.849Z"
         }
       ]
     },
