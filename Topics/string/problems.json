@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-02T04:52:24.849Z",
+  "updatedAt": "2027-01-02T12:35:06.704Z",
   "problems": [
     {
       "frontendId": "6",
@@ -24,6 +24,26 @@
           "path": "0006-zigzag-conversion/0006-zigzag-conversion.java",
           "sha": "aaa9be18707c3dba4a579253384ae110f0254ebf",
           "lastSyncedAt": "2027-01-01T06:56:20.016Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "10",
+      "title": "Regular Expression Matching",
+      "slug": "regular-expression-matching",
+      "problemName": "0010-regular-expression-matching",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/regular-expression-matching/",
+      "folderPath": "0010-regular-expression-matching/",
+      "readmePath": "0010-regular-expression-matching/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0010-regular-expression-matching.py",
+          "path": "0010-regular-expression-matching/0010-regular-expression-matching.py",
+          "sha": "e43f288dd7bac6ad82e616b1e2d704685bb83071",
+          "lastSyncedAt": "2027-01-02T12:35:06.704Z"
         }
       ]
     },
