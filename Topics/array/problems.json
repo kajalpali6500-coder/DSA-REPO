@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T06:58:00.420Z",
+  "updatedAt": "2027-01-02T04:00:40.973Z",
   "problems": [
     {
       "frontendId": "66",
@@ -24,6 +24,26 @@
           "path": "0066-plus-one/0066-plus-one.java",
           "sha": "b120883519f5dcfca83e6f2d2ee0cd5e3ecc584d",
           "lastSyncedAt": "2027-01-01T06:58:00.420Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "problemName": "1480-running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "folderPath": "1480-running-sum-of-1d-array/",
+      "readmePath": "1480-running-sum-of-1d-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1480-running-sum-of-1d-array.py",
+          "path": "1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.py",
+          "sha": "dec8edb3b9207c5984a46e68d77ba97fa3a63975",
+          "lastSyncedAt": "2027-01-02T04:00:40.973Z"
         }
       ]
     }
